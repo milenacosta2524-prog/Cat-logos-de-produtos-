@@ -1,0 +1,14 @@
+C:\Users\06798658458\Documents\produtos\produtos\bin\Debug\net8.0\produtos.exe
+C:\Users\06798658458\Documents\produtos\produtos\bin\Debug\net8.0\produtos.deps.json
+C:\Users\06798658458\Documents\produtos\produtos\bin\Debug\net8.0\produtos.runtimeconfig.json
+C:\Users\06798658458\Documents\produtos\produtos\bin\Debug\net8.0\produtos.dll
+C:\Users\06798658458\Documents\produtos\produtos\bin\Debug\net8.0\produtos.pdb
+C:\Users\06798658458\Documents\produtos\produtos\obj\Debug\net8.0\produtos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\06798658458\Documents\produtos\produtos\obj\Debug\net8.0\produtos.AssemblyInfoInputs.cache
+C:\Users\06798658458\Documents\produtos\produtos\obj\Debug\net8.0\produtos.AssemblyInfo.cs
+C:\Users\06798658458\Documents\produtos\produtos\obj\Debug\net8.0\produtos.csproj.CoreCompileInputs.cache
+C:\Users\06798658458\Documents\produtos\produtos\obj\Debug\net8.0\produtos.dll
+C:\Users\06798658458\Documents\produtos\produtos\obj\Debug\net8.0\refint\produtos.dll
+C:\Users\06798658458\Documents\produtos\produtos\obj\Debug\net8.0\produtos.pdb
+C:\Users\06798658458\Documents\produtos\produtos\obj\Debug\net8.0\produtos.genruntimeconfig.cache
+C:\Users\06798658458\Documents\produtos\produtos\obj\Debug\net8.0\ref\produtos.dll
